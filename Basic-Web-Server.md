@@ -74,12 +74,15 @@ Should you encounter issues, check Apache error logs for clues:
 
 2. Submit screen capture of Apache’s Test Page
 
+<img width="1269" height="875" alt="{AA22D170-264A-4359-974E-97FCEB0A41FF}" src="https://github.com/user-attachments/assets/fffff9e0-65c2-4571-a02b-4780b0329793" />
+
+
 
 Troubleshooting: 
 1. The last sudo dnf -y update did not work properly for a  couple people so we are switching to using vmware
 * https://rockylinux.org/download 
 * This is the Rocky Linux download, once downloaded follow the lab as you would before issues
-
+* The vmware VM was able to complete this lab in 10 minutes as opposed to the download time on proxmox which took me over an hour to not get that far
 
 
 
