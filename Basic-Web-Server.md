@@ -75,7 +75,10 @@ Should you encounter issues, check Apache error logs for clues:
 2. Submit screen capture of Apache’s Test Page
 
 
-
+Troubleshooting: 
+1. The last sudo dnf -y update did not work properly for a  couple people so we are switching to using vmware
+* https://rockylinux.org/download 
+* This is the Rocky Linux download, once downloaded follow the lab as you would before issues
 
 
 
