@@ -45,7 +45,7 @@
 ***
 
 Should you encounter issues, check Apache error logs for clues: 
-> sudo journalctl -u httpd
+> `sudo journalctl -u httpd`
 
 
 ***
@@ -55,15 +55,15 @@ Should you encounter issues, check Apache error logs for clues:
 > `curl -s http://Your_IP_Here | grep -i "powered by rocky linux"` 
 > `curl -s http://10.0.17.19 | grep -i "powered by rocky linux"`
 2. Prepare Rocky to use applications like a web browser by installing some needed packages:
-> Sudo dnf install -y dnf-plugins-core
+> `Sudo dnf install -y dnf-plugins-core`
 
-> Sudo dnf install -y epel-release
+> `Sudo dnf install -y epel-release`
 
-> Sudo dnf config-manager --set-enabled crb
+> `Sudo dnf config-manager --set-enabled crb`
 
-> Sudo dnf update -y
+> `Sudo dnf update -y`
 
-> Sudo dnf install -y
+> `Sudo dnf install -y`
 
 3. Launch your Lynx web browser using your IPv4 address discovered earlier
 > lynx http://10.0.17.19
