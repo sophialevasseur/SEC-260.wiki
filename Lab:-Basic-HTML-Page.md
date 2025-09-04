@@ -1,4 +1,5 @@
-1. Open up your Rocky Linux VM and create a file called index.html
+1. Open up your Rocky Linux VM, navigate to your html directory, create a file called index.html
+- `cd /var/www/html`
 - `vi index.html`
 
 2. Follow the following layout to create your web page: 
@@ -13,5 +14,9 @@
 4. Go to your browser and open your webpage!
 * http://<Your Web Server's IP Here>
 * http://10.0.17.19
+
+***
+
+<img width="1018" height="336" alt="{97C3C77B-6CC2-4EFD-85CB-0DDFAC8BABF9}" src="https://github.com/user-attachments/assets/b156c4f3-365e-4946-bf40-661e623be053" />
 
 
