@@ -1,6 +1,19 @@
-# Create the following directories:
-* `mkdir ./about`
-* `mkdir ./locations`
+# Helpful Commands: 
+1. mkdir directory_name
+* Creates a directory
+2. cd
+* navigates to different directories
+3. cd ..
+* exits directories
+
+# Creating directories:
+1. Navigate to the html folder
+* `cd /var/www/html`
+2. Create the two directories
+* `mkdir about locations`
+- This will create two separate 
+
+
 * `mkdir ./locations/Montreal`
 * `mkdir ./locations/Detroit`
 * `mkdir ./locations/Berlin`
