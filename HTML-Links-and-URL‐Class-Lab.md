@@ -43,13 +43,22 @@
 
 # Add absolute links from some of the pages to the others
 
-Adding link: 
+* Absolute links are the full path of the URL
+* For these, I went to my about.html and added an absolute link to both my locations page and my Montreal page
+
+***
+
+<img width="615" height="253" alt="{8AF3BD49-0909-4E28-90D5-7EC8D2C05995}" src="https://github.com/user-attachments/assets/48440339-996f-45d2-a624-b9ee77b8f618" />
+
+<img width="476" height="234" alt="{894B326A-2B3D-4B9F-AA46-0BF1B50F6238}" src="https://github.com/user-attachments/assets/a5d6ed7f-f220-4269-b8c0-29518dc7a5ec" />
+
+
+***
 
 
 # Add some relative links to some of the pages (to see the differences between absolute and relative links)
+* Relative links are not the full url but just partial sections of it. You can only use these when you are navigating around an html.
 
-# Deliverables: 
-1. 
-
-2. 
-
+***
+<img width="419" height="213" alt="{E130425E-30E9-48C0-B3EB-D62B28267241}" src="https://github.com/user-attachments/assets/0ed3df08-e6e2-4bf1-9555-c151d87b85c6" />
+<img width="399" height="272" alt="{4AA0351F-7E22-40CF-9224-3B9ED29FE99E}" src="https://github.com/user-attachments/assets/b8e862d6-d294-4d4d-bba7-08a7b6b52dfd" />
