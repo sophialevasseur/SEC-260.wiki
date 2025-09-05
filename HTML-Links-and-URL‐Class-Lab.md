@@ -44,7 +44,6 @@
 # Add absolute links from some of the pages to the others
 
 Adding link: 
-<img width="1009" height="334" alt="image" src="https://github.com/user-attachments/assets/ef0a0cb9-88be-4bdc-94ed-43ce79e3b68d" />
 
 
 # Add some relative links to some of the pages (to see the differences between absolute and relative links)
