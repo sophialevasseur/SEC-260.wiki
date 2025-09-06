@@ -22,7 +22,12 @@
 <img width="638" height="97" alt="{6A1F9B5D-CE15-42C8-A58A-099DE67C7130}" src="https://github.com/user-attachments/assets/07bbc0a5-d6d7-4a35-933b-01f46959d3b0" />
 
 ***
-2. 
+2. Netcat command: 
+
+***
+
+<img width="1539" height="274" alt="{60C93FDF-BCC0-470E-BCEB-7246779E94FB}" src="https://github.com/user-attachments/assets/529caefa-0ef1-4d69-9827-a3da978605ac" />
+
 
 # Curl HTTP Request: 
 
